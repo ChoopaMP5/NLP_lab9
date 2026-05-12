@@ -1,0 +1,10 @@
+transformers==5.8.0
+accelerate==1.13.0
+SpeechRecognition==3.16.1
+PyAudio==0.2.14
+soundfile==0.13.1
+gTTS==2.5.4
+spacy==3.8.13 # Додатково завантажити: python -m spacy download uk_core_news_sm
+numpy==2.4.4
+bitsandbytes==0.49.2
+scikit-learn==1.8.0
